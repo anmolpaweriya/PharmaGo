@@ -1,0 +1,6 @@
+out/
+sources.txt
+*.class
+.DS_Store
+.idea/
+*.iml
